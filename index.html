@@ -4,186 +4,34 @@
 <meta name="description" content="Charmosa Moda Fitness: macaquinhos, conjuntos, shorts e leggings com preço de atacado. Charme não é luxo, é atitude.">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-:root{--bg:#1d0514;--panel:#2b0a1f;--pink:#f43f8e;--hot:#ff2e88;--rose:#f7b8c4;--txt:#fff5f8;--mut:#d9a7b8;--line:#5a2340}
-body{background:var(--bg);color:var(--txt);font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:480px;margin:0 auto;padding-bottom:74px}
-a{color:inherit;text-decoration:none}
-.top{background:linear-gradient(90deg,#c2185b,var(--hot));text-align:center;font-size:11px;letter-spacing:.14em;padding:7px 6px;font-weight:700}
-.hero{position:relative;overflow:hidden;background:radial-gradient(120% 90% at 85% 10%,#6d103f 0,#2b0a1f 55%,#1d0514 100%)}
-.hero img.foto{position:absolute;right:0;top:0;height:100%;width:56%;object-fit:cover;object-position:top center;border-radius:0 0 0 90px;opacity:.96}
-.hero .in{position:relative;padding:14px 16px 18px;min-height:300px}
-.logo{width:54px;height:54px;border-radius:50%;object-fit:cover;border:2px solid var(--rose)}
-.vert{position:absolute;left:2px;top:78px;writing-mode:vertical-rl;transform:rotate(180deg);font-weight:900;letter-spacing:.08em;font-size:30px;color:#ffd7e4;opacity:.95}
-.vert b{color:var(--hot)}
-.hero h1{margin:64px 0 0 34px;font-family:Georgia,serif;font-weight:500;font-size:27px;line-height:1.15;max-width:230px}
-.hero h1 em{color:var(--hot);font-style:italic}
-.hero p{margin:8px 0 0 34px;font-size:11px;letter-spacing:.16em;color:var(--rose)}
-.btn{display:inline-block;margin:14px 0 0 34px;border:1px solid var(--rose);border-radius:999px;padding:8px 16px;font-size:12px;letter-spacing:.1em;font-weight:700;background:rgba(29,5,20,.55)}
-.sec{padding:14px 16px 4px}
-.sec h2{font-size:12px;letter-spacing:.18em;color:var(--rose);display:flex;justify-content:space-between;align-items:center}
-.sec h2 span{letter-spacing:0;text-transform:none;color:var(--mut);font-size:11px}
-.chips{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
-.chip{border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:7px 14px;font-size:13px;font-weight:700;cursor:pointer}
-.chip.on{background:var(--hot);border-color:var(--hot)}
-.rail{display:flex;gap:10px;overflow-x:auto;padding:12px 16px 6px;scroll-snap-type:x mandatory;scrollbar-width:none}
-.rail::-webkit-scrollbar{display:none}
-.card{flex:0 0 132px;scroll-snap-align:start;background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden}
-.card img{width:100%;height:118px;object-fit:cover;object-position:top center;display:block}
-.card .c{padding:8px 10px 10px}
-.card h3{font-size:13px;font-weight:600}
-.card .pr{color:var(--hot);font-weight:800;font-size:16px;margin-top:2px}
-.card .pr small{color:var(--mut);font-weight:400;font-size:11px}
-.card button{margin-top:8px;width:100%;background:none;border:1px solid var(--pink);color:var(--rose);border-radius:999px;padding:6px;font-size:12px;font-weight:700;cursor:pointer}
-.pedido{margin:14px 16px 0;background:linear-gradient(135deg,#8e0e4a,#4a0a2c);border:1px solid #a83a6b;border-radius:16px;padding:14px}
-.pedido small{letter-spacing:.18em;color:var(--rose);font-size:10px}
-.pedido h2{font-family:Georgia,serif;font-weight:500;font-size:21px;margin:4px 0 2px}
-.pedido p{font-size:12px;color:#f3cdd9}
-.qtd{display:flex;align-items:center;gap:12px;margin:12px 0}
-.qtd button{width:34px;height:34px;border-radius:50%;border:1px solid var(--rose);background:none;color:#fff;font-size:18px;cursor:pointer}
-.qtd button.mais{background:var(--hot);border-color:var(--hot)}
-.qtd b{font-size:18px;min-width:22px;text-align:center}
-.qtd span{font-size:11px;color:#f3cdd9}
-.sel{width:100%;margin-top:10px;background:#2b0a1f;color:var(--txt);border:1px solid var(--line);border-radius:10px;padding:10px;font-size:14px}
-.wpp{display:block;text-align:center;background:#22c55e;color:#06280f;font-weight:800;border-radius:999px;padding:12px;margin-top:12px;font-size:15px}
-.wpp2{display:block;text-align:center;border:1px solid var(--rose);color:var(--rose);font-weight:700;border-radius:999px;padding:10px;margin-top:8px;font-size:13px}
-.tela{display:none}.tela.on{display:block}
-.lista{padding:6px 16px}
-.item{display:flex;gap:12px;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:10px;margin-top:10px}
-.item img{width:56px;height:64px;object-fit:cover;object-position:top center;border-radius:10px}
-.item h3{font-size:14px}.item p{font-size:12px;color:var(--mut)}
-.item .pr{margin-left:auto;color:var(--hot);font-weight:800;white-space:nowrap}
-table{width:calc(100% - 32px);margin:12px 16px 0;border-collapse:collapse;font-size:13px}
-th,td{border:1px solid var(--line);padding:9px;text-align:left}
-th{background:var(--panel);color:var(--rose);letter-spacing:.06em}
-.nota{padding:10px 16px 0;font-size:12px;color:var(--mut);line-height:1.5}
-.foot{text-align:center;font-size:11px;color:var(--mut);padding:16px 10px 4px}
-.assinatura{text-align:center;font-size:10px;color:#a97a8c;padding:2px 10px 8px}
-.assinatura a{color:#c99bab}
+body{background:#1d0514;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+.pagina{position:relative;width:100%;max-width:480px;margin:0 auto;aspect-ratio:9/16}
+.pagina img.fundo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.zona{position:absolute;display:block;-webkit-tap-highlight-color:transparent}
+.assinatura{max-width:480px;margin:0 auto;text-align:center;font-size:10px;color:#a97a8c;padding:7px 10px 10px;background:#1d0514}
+.assinatura a{color:#c99bab;text-decoration:none}
 .assinatura svg{vertical-align:-2px}
-nav{position:fixed;left:50%;transform:translateX(-50%);bottom:0;width:100%;max-width:480px;background:rgba(29,5,20,.96);border-top:1px solid var(--line);display:flex;z-index:9}
-nav button{flex:1;background:none;border:0;color:var(--mut);font-size:11px;padding:8px 0 10px;cursor:pointer}
-nav button svg{display:block;margin:0 auto 2px}
-nav button.on{color:var(--hot)}
-@media(max-height:700px){.hero .in{min-height:250px}.hero h1{font-size:23px;margin-top:48px}.card img{height:96px}}
 </style></head><body>
-<div class="top">MODA FITNESS · PREÇO DE ATACADO</div>
-
-<section class="tela on" id="t-inicio">
-  <div class="hero">
-    <img class="foto" src="hero.jpg" alt="Modelo com macaquinho rosa Charmosa Fitness">
-    <div class="in">
-      <img class="logo" src="logo.jpg" alt="Logo Charmosa Fitness">
-      <div class="vert">CHAR<b>MOSA</b></div>
-      <h1>Charme não é luxo. <em>É atitude.</em></h1>
-      <p>MACAQUINHOS · CONJUNTOS · SHORTS</p>
-      <a class="btn" href="#" onclick="ir('looks');return false">VER NOVIDADES</a>
-    </div>
-  </div>
-  <div class="sec"><h2>ESCOLHA SEU TAMANHO</h2>
-    <div class="chips" id="tamanhos">
-      <button class="chip">P</button><button class="chip on">M</button><button class="chip">G</button><button class="chip">36–42</button>
-    </div>
-  </div>
-  <div class="sec"><h2>MAIS VENDIDOS <span>arraste para ver</span></h2></div>
-  <div class="rail" id="rail"></div>
-  <div class="pedido">
-    <small>ATACADO</small>
-    <h2>Monte seu pedido</h2>
-    <p>Escolha o modelo, o tamanho e a quantidade.</p>
-    <select class="sel" id="modelo"></select>
-    <div class="qtd"><button onclick="muda(-1)" aria-label="Diminuir">−</button><b id="q">1</b><button class="mais" onclick="muda(1)" aria-label="Aumentar">+</button><span id="resumo"></span></div>
-    <a class="wpp" href="https://whatsss.link/ubke2c" target="_blank" rel="noopener">Enviar pedido no WhatsApp</a>
-    <a class="wpp2" href="https://whatsss.link/hjuzo4" target="_blank" rel="noopener">WhatsApp 2</a>
-  </div>
-</section>
-
-<section class="tela" id="t-looks">
-  <div class="sec"><h2>LOOKS <span>preço de atacado</span></h2></div>
-  <div class="lista" id="lista"></div>
-  <p class="nota">Preços no dinheiro. No cartão, acréscimo de R$ 5 por peça. Cores e disponibilidade confirmadas no WhatsApp.</p>
-  <div class="sec"><a class="wpp" href="https://whatsss.link/ubke2c" target="_blank" rel="noopener">Pedir no WhatsApp</a></div>
-</section>
-
-<section class="tela" id="t-tamanhos">
-  <div class="sec"><h2>TAMANHOS</h2></div>
-  <table>
-    <tr><th>Tamanho</th><th>Veste</th><th>Peças</th></tr>
-    <tr><td>P</td><td>36</td><td>Short duplo e conjuntos</td></tr>
-    <tr><td>M</td><td>38–40</td><td>Short duplo e conjuntos</td></tr>
-    <tr><td>G</td><td>42</td><td>Short duplo e conjuntos</td></tr>
-    <tr><td>Único</td><td>36–42</td><td>Macaquinho em poliamida</td></tr>
-  </table>
-  <p class="nota">Ficou na dúvida entre dois tamanhos? Chama no WhatsApp que a gente ajuda a escolher pelo seu manequim.</p>
-  <div class="sec"><a class="wpp" href="https://whatsss.link/ubke2c" target="_blank" rel="noopener">Tirar dúvida no WhatsApp</a></div>
-</section>
-
-<section class="tela" id="t-pedir">
-  <div class="sec"><h2>PEDIR</h2></div>
-  <div class="pedido" style="margin-top:12px">
-    <small>ATACADO</small>
-    <h2>Monte seu pedido</h2>
-    <p>Escolha o modelo, o tamanho e a quantidade.</p>
-    <select class="sel" id="modelo2"></select>
-    <div class="qtd"><button onclick="muda(-1)" aria-label="Diminuir">−</button><b id="q2">1</b><button class="mais" onclick="muda(1)" aria-label="Aumentar">+</button><span id="resumo2"></span></div>
-    <a class="wpp" href="https://whatsss.link/ubke2c" target="_blank" rel="noopener">Enviar pedido no WhatsApp 1</a>
-    <a class="wpp2" href="https://whatsss.link/hjuzo4" target="_blank" rel="noopener">Enviar pedido no WhatsApp 2</a>
-  </div>
-  <p class="nota">Loja física e online. Segunda a sexta até 17h, sábado até 15h.</p>
-  <div class="sec"><a class="wpp2" href="https://www.instagram.com/charmosafitness.oficial" target="_blank" rel="noopener">Instagram @charmosafitness.oficial</a></div>
-</section>
-
-<div class="foot">Loja física e online · Seg a sex até 17h · Sáb até 15h</div>
+<div class="pagina">
+  <img class="fundo" src="fundo.jpg" alt="Charmosa Fitness — moda fitness com preço de atacado">
+  <!-- Ver novidades -->
+  <a class="zona" style="left:17%;top:44.6%;width:24%;height:2.6%" href="https://www.instagram.com/charmosafitness.oficial" target="_blank" rel="noopener" aria-label="Ver novidades no Instagram"></a>
+  <!-- Tamanhos P M G 36-42 -->
+  <a class="zona" style="left:29%;top:53.2%;width:9%;height:3%" href="https://whatsss.link/ubke2c" target="_blank" rel="noopener" aria-label="Tamanho P no WhatsApp"></a>
+  <a class="zona" style="left:39.5%;top:53.2%;width:9%;height:3%" href="https://whatsss.link/ubke2c" target="_blank" rel="noopener" aria-label="Tamanho M no WhatsApp"></a>
+  <a class="zona" style="left:50%;top:53.2%;width:9%;height:3%" href="https://whatsss.link/ubke2c" target="_blank" rel="noopener" aria-label="Tamanho G no WhatsApp"></a>
+  <a class="zona" style="left:60.5%;top:53.2%;width:13%;height:3%" href="https://whatsss.link/ubke2c" target="_blank" rel="noopener" aria-label="Tamanhos 36 a 42 no WhatsApp"></a>
+  <!-- Cards mais vendidos -->
+  <a class="zona" style="left:4%;top:59.3%;width:33%;height:17%" href="https://whatsss.link/ubke2c" target="_blank" rel="noopener" aria-label="Macaquinho R$ 40 no WhatsApp"></a>
+  <a class="zona" style="left:39%;top:59.3%;width:33%;height:17%" href="https://whatsss.link/ubke2c" target="_blank" rel="noopener" aria-label="Conjunto R$ 70 no WhatsApp"></a>
+  <a class="zona" style="left:74%;top:59.3%;width:26%;height:17%" href="https://whatsss.link/hjuzo4" target="_blank" rel="noopener" aria-label="Short duplo R$ 55 no WhatsApp"></a>
+  <!-- Enviar pedido no WhatsApp -->
+  <a class="zona" style="left:5%;top:88.2%;width:57%;height:3.6%" href="https://whatsss.link/ubke2c" target="_blank" rel="noopener" aria-label="Enviar pedido no WhatsApp"></a>
+  <!-- Menu de baixo -->
+  <a class="zona" style="left:0;top:95.6%;width:25%;height:4.4%" href="#" onclick="window.scrollTo({top:0,behavior:'smooth'});return false" aria-label="Início"></a>
+  <a class="zona" style="left:25%;top:95.6%;width:25%;height:4.4%" href="https://www.instagram.com/charmosafitness.oficial" target="_blank" rel="noopener" aria-label="Looks no Instagram"></a>
+  <a class="zona" style="left:50%;top:95.6%;width:25%;height:4.4%" href="https://whatsss.link/ubke2c" target="_blank" rel="noopener" aria-label="Tamanhos no WhatsApp"></a>
+  <a class="zona" style="left:75%;top:95.6%;width:25%;height:4.4%" href="https://whatsss.link/ubke2c" target="_blank" rel="noopener" aria-label="Pedir no WhatsApp"></a>
+</div>
 <div class="assinatura">Desenvolvido por MO Digital Pro · <a href="https://modigitalpro.vercel.app" target="_blank" rel="noopener"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg> Saiba mais</a></div>
-
-<nav>
-  <button class="on" data-t="inicio" onclick="ir('inicio')"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 10.5 12 3l9 7.5V21h-6v-6H9v6H3z"/></svg>Início</button>
-  <button data-t="looks" onclick="ir('looks')"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3a2 2 0 1 1 2 2c-1.2.3-2 1-2 2.5L21 13a2 2 0 0 1-1 3.7H4A2 2 0 0 1 3 13z"/></svg>Looks</button>
-  <button data-t="tamanhos" onclick="ir('tamanhos')"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="9" width="20" height="6" rx="1"/><path d="M6 9v3M10 9v3M14 9v3M18 9v3"/></svg>Tamanhos</button>
-  <button data-t="pedir" onclick="ir('pedir')"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M8.5 10V6a3.5 3.5 0 0 1 7 0v4"/></svg>Pedir</button>
-</nav>
-
-<script>
-var produtos=[
- {n:'Macaquinho em poliamida',p:40,img:'prod-macaquinho.jpg',d:'Tamanho único, veste 36 ao 42'},
- {n:'Conjunto short duplo',p:70,img:'prod-conjunto.jpg',d:'Top e short, tamanhos M e G'},
- {n:'Short duplo com bolso',p:55,img:'prod-short.jpg',d:'Bolso lateral, tamanhos P, M e G'}
-];
-var q=1,tam='M';
-function brl(v){return 'R$ '+v.toFixed(2).replace('.',',')}
-function render(){
- document.getElementById('rail').innerHTML=produtos.map(function(x,i){
-  return '<div class="card"><img src="'+x.img+'" alt="'+x.n+'"><div class="c"><h3>'+x.n+'</h3><div class="pr">'+brl(x.p)+' <small>no dinheiro</small></div><button onclick="escolhe('+i+')">Quero esse</button></div></div>'}).join('');
- document.getElementById('lista').innerHTML=produtos.map(function(x,i){
-  return '<div class="item"><img src="'+x.img+'" alt="'+x.n+'"><div><h3>'+x.n+'</h3><p>'+x.d+'</p></div><div class="pr">'+brl(x.p)+'</div></div>'}).join('');
- var opts=produtos.map(function(x,i){return '<option value="'+i+'">'+x.n+' — '+brl(x.p)+'</option>'}).join('');
- document.getElementById('modelo').innerHTML=opts;
- document.getElementById('modelo2').innerHTML=opts;
- resumo();
-}
-function resumo(){
- var i=+document.getElementById('modelo').value||0;
- document.getElementById('modelo2').value=i;
- var t=produtos[i].n+' · Tam '+tam+' · '+q+'x = '+brl(produtos[i].p*q);
- document.getElementById('q').textContent=q;
- document.getElementById('q2').textContent=q;
- document.getElementById('resumo').textContent=t;
- document.getElementById('resumo2').textContent=t;
-}
-function muda(d){q=Math.max(1,Math.min(99,q+d));resumo()}
-function escolhe(i){document.getElementById('modelo').value=i;resumo();document.querySelector('.pedido').scrollIntoView({behavior:'smooth'})}
-function ir(t){
- document.querySelectorAll('.tela').forEach(function(s){s.classList.remove('on')});
- document.getElementById('t-'+t).classList.add('on');
- document.querySelectorAll('nav button').forEach(function(b){b.classList.toggle('on',b.dataset.t===t)});
- window.scrollTo({top:0});
-}
-document.getElementById('modelo').addEventListener('change',resumo);
-document.getElementById('modelo2').addEventListener('change',function(){document.getElementById('modelo').value=this.value;resumo()});
-document.querySelectorAll('#tamanhos .chip').forEach(function(c){
- c.addEventListener('click',function(){
-  document.querySelectorAll('#tamanhos .chip').forEach(function(x){x.classList.remove('on')});
-  c.classList.add('on');tam=c.textContent;resumo();
- });
-});
-render();
-</script>
 </body></html>
